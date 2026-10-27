@@ -1,5 +1,7 @@
 /.superpowers
-/docs
+# docs/ je lokálne (smoke-cases s reálnymi IČO, handoff stav) — okrem znalostí agentov
+/docs/*
+!/docs/agents/
 node_modules/
 dist/
 data/
