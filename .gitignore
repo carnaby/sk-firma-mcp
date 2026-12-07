@@ -9,3 +9,7 @@ data/
 !.env.example
 *.sqlite
 *.sqlite-*
+
+# Claude Code: settings.json sa commituje, osobné nastavenia a worktrees nie
+.claude/settings.local.json
+.claude/worktrees/
